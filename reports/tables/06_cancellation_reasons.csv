@@ -1,0 +1,11 @@
+cancelled_by,cancel_reason,rides,share_of_party_pct,reason_rank
+Customer,Driver too far away,1339,31.4,1
+Customer,Change of plans,1056,24.8,2
+Customer,Driver asked to cancel,849,19.9,3
+Customer,Wrong pickup address,593,13.9,4
+Customer,Fare too high,429,10.1,5
+Driver,Customer not reachable,1635,32.3,1
+Driver,Pickup too far,1484,29.3,2
+Driver,Vehicle issue,812,16.0,3
+Driver,Personal reason,725,14.3,4
+Driver,Too many passengers,412,8.1,5

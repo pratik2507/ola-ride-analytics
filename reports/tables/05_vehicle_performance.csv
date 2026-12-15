@@ -1,0 +1,6 @@
+vehicle_type,bookings,booking_share_pct,completion_rate_pct,revenue,revenue_share_pct,revenue_per_ride,revenue_per_km,avg_driver_rating
+Auto,15146,30.3,68.9,1298472,25.3,124.4,15.6,4.1
+Mini,10941,21.9,67.2,1178990,23.0,160.5,20.4,4.2
+Prime Sedan,8436,16.9,67.3,1178112,23.0,207.5,26.2,4.4
+Prime SUV,4527,9.1,64.9,848766,16.5,288.8,36.5,4.43
+Bike,10950,21.9,71.7,627191,12.2,79.8,10.0,4.24

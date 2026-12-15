@@ -1,0 +1,3 @@
+period,bookings,completion_rate_pct,driver_not_found_pct,driver_cancelled_pct,customer_cancelled_pct,estimated_lost_revenue
+Weekday rush hour,14120,60.7,17.8,13.2,8.3,952813
+Other hours,35880,71.6,10.9,8.9,8.6,1525061

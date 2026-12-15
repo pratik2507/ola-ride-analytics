@@ -1,0 +1,7 @@
+{
+  "name": "Ride analytics",
+  "dataColors": ["#B5482A", "#2F6F9F", "#D9C9C0", "#7A8B5C", "#C9973F"],
+  "background": "#FFFFFF",
+  "foreground": "#1F1E1A",
+  "tableAccent": "#B5482A"
+}

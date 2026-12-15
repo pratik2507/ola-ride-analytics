@@ -1,0 +1,6 @@
+vehicle_type,sort_order,segment
+Bike,1,Two-wheeler
+Auto,2,Three-wheeler
+Mini,3,Economy car
+Prime Sedan,4,Premium car
+Prime SUV,5,Premium car

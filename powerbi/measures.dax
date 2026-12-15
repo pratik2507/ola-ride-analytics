@@ -1,0 +1,23 @@
+// Add each one with Modeling > New measure, in the fact_rides table.
+
+Bookings = COUNTROWS ( fact_rides )
+
+Completed Rides = CALCULATE ( [Bookings], fact_rides[is_completed] = 1 )
+
+Completion Rate = DIVIDE ( [Completed Rides], [Bookings] )
+
+Revenue = SUM ( fact_rides[fare] )
+
+Average Fare = DIVIDE ( [Revenue], [Completed Rides] )
+
+Average Driver Rating = AVERAGE ( fact_rides[driver_rating] )
+
+Driver Cancellation Rate = DIVIDE ( CALCULATE ( [Bookings], fact_rides[status] = "Cancelled by Driver" ), [Bookings] )
+
+Revenue Share = DIVIDE ( [Revenue], CALCULATE ( [Revenue], REMOVEFILTERS ( dim_vehicle ) ) )
+
+Revenue Previous Month = CALCULATE ( [Revenue], DATEADD ( dim_date[ride_date], -1, MONTH ) )
+
+Revenue MoM % = DIVIDE ( [Revenue] - [Revenue Previous Month], [Revenue Previous Month] )
+
+Revenue YTD = TOTALYTD ( [Revenue], dim_date[ride_date] )
